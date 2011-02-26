@@ -1,4 +1,4 @@
-* General
+General Options
 <table>
 <tr>
 <td><b>Hide when minimized</b></td><td>if the flag is set, main window will be hidden when it is minimized (not visible in a
@@ -21,4 +21,4 @@ date/time range of the currently selected filter. Hide other closed items.</td>
 
 </table>
 
-[[Time Recording Options]]
+See also: [[Time Recording Options]], [[Notification Options]]
