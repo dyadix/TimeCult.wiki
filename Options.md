@@ -20,3 +20,5 @@ date/time range of the currently selected filter. Hide other closed items.</td>
 </tr>
 
 </table>
+
+[[Time Recording Options]]
