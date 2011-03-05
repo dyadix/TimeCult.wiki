@@ -6,3 +6,4 @@
 * Migration to WinRun4j, a possibility to pin the program to Windows 7 task bar.
 * Join records feature.
 * Running timer data is saved periodically to the journal.
+* The on-line help is replaced with Wiki.
