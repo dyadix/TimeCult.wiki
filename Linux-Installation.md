@@ -1,9 +1,3 @@
-# Windows Installation
-
-TBD
-
-# Linux Installation
-
 ## Initial requirements
 - JRE 1.6 or above (linux distros like Linux Mint have Open JDK installed by default, this should be sufficient).
 - Java wrappers:
