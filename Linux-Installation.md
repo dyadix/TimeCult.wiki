@@ -4,14 +4,6 @@
 
 `sudo apt-get install java-wrappers`
 
-- SWT library. It's not bundled with Linux version of TimeCult not to create a dependency of timecult-<..>.tar.gz on 32/64 OS versions. To install SWT on GTK-3-compatible environment you may need to run the following commands:
-
-`sudo apt-get install libswt-gtk-3-jni libswt-gtk-3-java`
-
-or for cairo library (instead of libswt-gtk-3-jni):
-
-`sudo apt-get install libswt-cairo-gtk-3-jni`
-
 ## Download and unpack TimeCult
 
 Download timecult-<...>.tar.gz to `bin` directory and unpack its content using, for example, the following command:
